@@ -1,0 +1,67 @@
+*.sh
+*.html
+# OS/macOS
+.DS_Store
+Thumbs.db
+
+# Python bytecode and C extensions
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Test and coverage outputs
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Type checker / linters
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# IDE/editor configs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+temp/
+
+# TensorBoard logs
+runs/
+events.out.tfevents.*
+
+# Model checkpoints
+# checkpoints/
+# model.pth
+# *.pth
+
+# Datasets (large, kept outside Git)
+train_images/
+test_images/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Cache directories
+.cache/

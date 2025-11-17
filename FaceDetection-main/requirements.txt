@@ -1,0 +1,8 @@
+torch
+torchvision
+scikit-learn
+tensorboard
+pillow
+streamlit
+opencv-python
+imageio
