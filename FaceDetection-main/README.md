@@ -1,7 +1,7 @@
 # Face Detection with a Lightweight CNN
 
 ## Overview
-This project implements a lightweight convolutional neural network (CNN) for binary face classification (`face` vs `noface`) and a sliding-window detection pipeline. The detector builds an image pyramid, scans with a fixed-size window, classifies each window, and applies Non-Maximum Suppression (NMS) to produce final bounding boxes. The repo includes training scripts, inference scripts, a detection entrypoint, a submission-ready report notebook, a simply web app for face detection, and demo images with results.
+This project implements a lightweight convolutional neural network (CNN) for binary face classification (`face` vs `noface`) and a sliding-window detection pipeline. The detector builds an image pyramid, scans with a fixed-size window, classifies each window, and applies Non-Maximum Suppression (NMS) to produce final bounding boxes. The repo includes training scripts, inference scripts, a detection entrypoint, a report notebook, a simple web app for face detection, and demo images with results.
 
 ## Repository Structure
 - `train.py` — training script.
